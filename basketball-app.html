@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basketball Drill Generator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            color: darkblue;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        #drill {
+            font-size: 20px;
+            margin: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Basketball Drill Generator</h1>
+        <p>Click the button to get a new basketball practice drill.</p>
+
+        <div id="drill">Your drill will appear here!</div>
+
+        <button onclick="generateDrill()">Generate a Drill</button>
+
+        <p><a href="index.html">Back to Basketball Website</a></p>
+        <p><a href="startbootstrap-stylish-portfolio-gh-pages/index.html">View My Professional Résumé</a></p>
+    </div>
+
+    <script>
+        function generateDrill() {
+            var drills = [
+                "Shooting: Make 10 free throws in a row.",
+                "Shooting: Take 20 shots from five different spots.",
+                "Dribbling: Complete two minutes of alternating-hand dribbles.",
+                "Dribbling: Practice five crossovers with each hand.",
+                "Defense: Practice defensive slides for 30 seconds.",
+                "Defense: Stay in front of a partner for 30 seconds.",
+                "Passing: Complete 20 chest passes with a partner.",
+                "Finishing: Make 10 layups with your right hand and 10 with your left."
+            ];
+
+            var number = Math.floor(Math.random() * drills.length);
+            document.getElementById("drill").innerHTML = drills[number];
+        }
+    </script>
+
+</body>
+</html>

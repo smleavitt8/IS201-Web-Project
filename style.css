@@ -1,0 +1,38 @@
+body {
+    background-color: lightgray;
+    font-family: Arial;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+h2 {
+    color: darkred;
+}
+
+p {
+    font-size: 18px;
+    color: black;
+}
+.header {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+    position: relative;
+}
+
+.about {
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+}
+.tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: white;
+    color: navy;
+    padding: 5px;
+}
