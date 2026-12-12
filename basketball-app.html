@@ -40,6 +40,13 @@
     <div class="container">
         <h1>Basketball Drill Generator</h1>
         <p>Click the button to get a new basketball practice drill.</p>
+        <label for="difficulty">Choose your difficulty:</label>
+
+        <select id="difficulty">
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+        </select>
 
         <div id="drill">Your drill will appear here!</div>
 
@@ -50,21 +57,34 @@
     </div>
 
     <script>
-        function generateDrill() {
-            var drills = [
-                "Shooting: Make 10 free throws in a row.",
-                "Shooting: Take 20 shots from five different spots.",
-                "Dribbling: Complete two minutes of alternating-hand dribbles.",
-                "Dribbling: Practice five crossovers with each hand.",
-                "Defense: Practice defensive slides for 30 seconds.",
-                "Defense: Stay in front of a partner for 30 seconds.",
-                "Passing: Complete 20 chest passes with a partner.",
-                "Finishing: Make 10 layups with your right hand and 10 with your left."
-            ];
+    function generateDrill() {
+        var difficulty = document.getElementById("difficulty").value;
 
-            var number = Math.floor(Math.random() * drills.length);
-            document.getElementById("drill").innerHTML = drills[number];
+        var drills = [];
+
+        if (difficulty == "beginner") {
+            drills = [
+                "Shooting: Make 5 free throws.",
+                "Dribbling: Practice stationary dribbling with each hand for 30 seconds.",
+                "Passing: Complete 10 chest passes with a partner."
+            ];
+        } else if (difficulty == "intermediate") {
+            drills = [
+                "Shooting: Make 10 free throws in a row.",
+                "Dribbling: Complete two minutes of alternating-hand dribbles.",
+                "Defense: Practice defensive slides for 30 seconds."
+            ];
+        } else {
+            drills = [
+                "Shooting: Make 5 shots from five different spots without missing twice in a row.",
+                "Dribbling: Complete a full-court dribbling sequence using crossovers and between-the-legs moves.",
+                "Finishing: Make 10 left-hand layups and 10 right-hand layups at game speed."
+            ];
         }
+
+    var number = Math.floor(Math.random() * drills.length);
+    document.getElementById("drill").innerHTML = drills[number];
+}
     </script>
 
 </body>
